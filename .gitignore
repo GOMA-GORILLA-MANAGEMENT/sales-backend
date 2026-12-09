@@ -38,5 +38,5 @@ backend.tar.gz
 *.log
 *.tar.gz
 *.gnmap
-config.bat
 node_modules
+config.bat
